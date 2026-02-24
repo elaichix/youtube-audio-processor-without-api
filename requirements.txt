@@ -493,7 +493,7 @@ XlsxWriter==3.0.3
 xxhash==3.5.0
 yarl==1.18.3
 yfinance==0.2.18
-yt-dlp==2024.11.18
+yt-dlp==2026.2.21
 zaproxy==0.3.2
 zipp==3.21.0
 zope.event==5.0
