@@ -443,7 +443,7 @@ torchaudio==2.4.0+cu121
 torchcrepe==0.0.23
 torchdiffeq==0.2.4
 torchvision==0.19.0+cu121
-tornado==6.3.2
+tornado==6.5.5
 TorToiSe @ file:///C:/Users/Nuba/Desktop/audiobook_maker/modules/tortoise_tts_api/modules/tortoise_tts
 tqdm==4.65.0
 traitlets==5.9.0
