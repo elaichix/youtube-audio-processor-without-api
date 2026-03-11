@@ -163,7 +163,7 @@ grpcio-status==1.68.0
 gsa-pytorch==0.2.2
 gTTS==2.3.1
 gunicorn==23.0.0
-h11==0.14.0
+h11==0.16.0
 h2==3.2.0
 hjson==3.1.0
 holidays==0.64
