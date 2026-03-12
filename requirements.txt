@@ -269,7 +269,7 @@ openapi-python-client==0.13.4
 opencv-python==4.10.0.84
 opencv-python-headless==4.10.0.84
 openpyxl==3.0.10
-orjson==3.8.10
+orjson==3.11.6
 outcome==1.2.0
 packaging==24.2
 paginate==0.5.7
