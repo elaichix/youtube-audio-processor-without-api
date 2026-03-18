@@ -463,7 +463,7 @@ tzdata==2023.3
 tzlocal==5.0.1
 ua-generator==1.0.6
 uc-micro-py==1.0.2
-ujson==5.7.0
+ujson==5.12.0
 Unidecode==1.3.8
 uritemplate==4.1.1
 urllib3==2.3.0
