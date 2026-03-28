@@ -71,7 +71,7 @@ ConfigArgParse==1.7
 contourpy==1.0.7
 convertdate==2.4.0
 coverage==7.2.6
-cryptography==40.0.2
+cryptography==46.0.6
 cssselect==1.2.0
 csvw==3.5.1
 customtkinter==5.1.3
