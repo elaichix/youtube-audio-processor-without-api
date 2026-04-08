@@ -412,7 +412,7 @@ SpeechRecognition==3.10.0
 SQLAlchemy==2.0.15
 SQLAlchemy-Utils==0.41.1
 sqlmap==1.9.4
-sqlparse==0.4.4
+sqlparse==0.5.4
 srsly==2.4.6
 stack-data==0.6.2
 stanio==0.5.1
