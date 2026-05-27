@@ -280,7 +280,7 @@ pathspec==0.11.1
 pathy==0.10.1
 phonemizer==3.3.0
 pickleshare==0.7.5
-Pillow==10.0.1
+Pillow==12.2.0
 pinecone-client==2.2.1
 platformdirs==3.5.1
 playsound==1.2.2
